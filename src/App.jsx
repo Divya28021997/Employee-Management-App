@@ -54,7 +54,7 @@ function App() {
 
   // Fetch Employeees:
   const fetchEmployees = async () => {
-  const res = await axios.get("/api/employees");
+  const res = await axios.get("http://localhost:3000/employees");
   console.log('response from server =>:', res);  
   return res.data;
 };
