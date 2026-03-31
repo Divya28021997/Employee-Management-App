@@ -1,0 +1,87 @@
+{
+    "employees": [
+        {
+            "id": 1,
+            "name": "Ramu",
+            "mobileNumber": "9123456780",
+            "age": 27,
+            "gender": "Male",
+            "skills": [
+                "frontend",
+                "backend"
+            ]
+        },
+        {
+            "id": 2,
+            "name": "Anjali",
+            "mobileNumber": "9876543210",
+            "age": 24,
+            "gender": "Female",
+            "skills": [
+                "frontend"
+            ]
+        },
+        {
+            "id": 3,
+            "name": "Rahul",
+            "mobileNumber": "9012345678",
+            "age": 30,
+            "gender": "Male",
+            "skills": [
+                "backend"
+            ]
+        },
+        {
+            "id": 4,
+            "name": "Sneha",
+            "mobileNumber": "9988776655",
+            "age": 26,
+            "gender": "Female",
+            "skills": [
+                "frontend",
+                "backend"
+            ]
+        },
+        {
+            "id": 5,
+            "name": "Karthik",
+            "mobileNumber": "9090909090",
+            "age": 29,
+            "gender": "Male",
+            "skills": [
+                "backend"
+            ]
+        },
+        {
+            "id": 6,
+            "name": "Priya",
+            "mobileNumber": "9345678901",
+            "age": 23,
+            "gender": "Female",
+            "skills": [
+                "frontend"
+            ]
+        },
+        {
+            "id": 7,
+            "name": "Arun",
+            "mobileNumber": "9789012345",
+            "age": 31,
+            "gender": "Male",
+            "skills": [
+                "frontend",
+                "backend"
+            ]
+        },
+        {
+            "id": 8,
+            "name": "Meena",
+            "mobileNumber": "9654321870",
+            "age": 28,
+            "gender": "Female",
+            "skills": [
+                "backend"
+            ]
+        }
+    ]
+}

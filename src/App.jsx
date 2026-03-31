@@ -3,6 +3,7 @@ import EmployeeForm from "./components/EmployeeForm";
 import EmployeeTable from "./components/EmployeeTable";
 import EditEmployeeModal from "./components/EditEmployeeModal";
 import { Toaster, toast } from "sonner";
+import axios from 'axios';
 
 function App() {
   const [employees, setEmployees] = useState(()=>{
@@ -50,6 +51,17 @@ function App() {
     })
     toast.info(`${updatedData.name} updated!`)
   };
+
+  // Fetch Employeees:
+  const fetchEmployees = async () => {
+  const res = await axios.get("/api/employees");
+  console.log('response from server =>:', res);  
+  return res.data;
+};
+
+useEffect(()=> {
+  fetchEmployees()
+}, [])
 
   return (
       <div style={{ padding: "20px"}}>
